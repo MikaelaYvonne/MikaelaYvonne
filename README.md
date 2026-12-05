@@ -1,76 +1,115 @@
-## Hi, I'm Mikaela 👋
+<div align="center">
 
-Software engineering student building full-stack and AI-powered applications.
-Most of my recent work lives at the intersection of **TypeScript services**, **RAG pipelines**, and **real-time collaboration**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:A371F7&height=190&section=header&text=Mikaela%20Yvonne&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%2B%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="Mikaela Yvonne" />
 
----
+<a href="https://github.com/MikaelaYvonne">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+engineering+student;TypeScript+services+%26+real-time+systems;RAG+pipelines+and+AI+workspaces;Always+shipping+something+new" alt="What I do" />
+</a>
 
-### 🛠️ Tech Stack
+<br/>
 
-**Languages**
+<img src="https://komarev.com/ghpvc/?username=MikaelaYvonne&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+</div>
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Backend**
-
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**AI / ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-
-Sentence-Transformers · semantic chunking · document extraction · vector search
-
-**Data & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Testing & Tooling**
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-### 🌱 Currently learning
-
-Distributed system design · algorithms & data structures · Salesforce/Apex
-
----
+<br/>
 
 <div align="center">
 
-![Mikaela's GitHub stats](https://github-readme-stats.vercel.app/api?username=MikaelaYvonne&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent)
+I build **full-stack and AI-powered applications** — most of my recent work sits where
+**TypeScript services**, **retrieval pipelines**, and **real-time collaboration** meet.
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:A371F7&height=3&section=header" width="100%" alt="" />
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<h4>Languages</h4>
+
+<img src="https://skillicons.dev/icons?i=ts,python,java,js,html,css,bash&theme=dark" alt="TypeScript, Python, Java, JavaScript, HTML, CSS, Bash" />
+
+<h4>Frontend</h4>
+
+<img src="https://skillicons.dev/icons?i=react,vite&theme=dark" alt="React, Vite" />
+
+<p>
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+</p>
+
+<h4>Backend</h4>
+
+<img src="https://skillicons.dev/icons?i=nestjs,express,fastapi,prisma&theme=dark" alt="NestJS, Express, FastAPI, Prisma" />
+
+<p>
+<img src="https://img.shields.io/badge/Passport-34E27A?style=for-the-badge&logo=passport&logoColor=black" alt="Passport" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.0" />
+</p>
+
+<h4>AI &amp; Machine Learning</h4>
+
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Transformers" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/RAG-6E56CF?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+</p>
+
+<sub>Sentence-Transformers · semantic chunking · document extraction · vector search</sub>
+
+<h4>Data &amp; Infrastructure</h4>
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,docker&theme=dark" alt="PostgreSQL, Redis, Docker" />
+
+<p>
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
+</p>
+
+<h4>Testing &amp; Tooling</h4>
+
+<img src="https://skillicons.dev/icons?i=jest,git,github,vscode&theme=dark" alt="Jest, Git, GitHub, VS Code" />
+
+<p>
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+<img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black" alt="Prettier" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:A371F7&height=3&section=header" width="100%" alt="" />
+
+## 📊 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=MikaelaYvonne&theme=transparent&hide_border=true&ring=58A6FF&fire=A371F7&currStreakLabel=58A6FF&dates=8B949E" alt="Contribution streak" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:A371F7&height=3&section=header" width="100%" alt="" />
+
+## 🌱 Currently Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Distributed_System_Design-58A6FF?style=for-the-badge&logoColor=white" alt="Distributed System Design" />
+<img src="https://img.shields.io/badge/Algorithms_%26_Data_Structures-A371F7?style=for-the-badge&logoColor=white" alt="Algorithms and Data Structures" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Salesforce_Apex-00A1E0?style=for-the-badge&logoColor=white" alt="Salesforce Apex" />
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A371F7,100:58A6FF&height=120&section=footer" width="100%" alt="" />
